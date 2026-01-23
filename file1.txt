@@ -1,0 +1,1 @@
+"Updating file1 with a newline" 
