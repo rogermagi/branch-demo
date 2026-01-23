@@ -1,2 +1,4 @@
 "Updating file1 with a newline" 
 "Adding a line at the end" 
+"Adding a greeting at the end" 
+"Have a good day"  
