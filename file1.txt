@@ -2,3 +2,5 @@
 "Adding a line at the end" 
 "Adding a greeting at the end" 
 "Have a good day"  
+
+Adding a line to demo diff tool

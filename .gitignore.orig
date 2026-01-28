@@ -1,0 +1,7 @@
+logs/
+<<<<<<< HEAD
+personal/
+=======
+personal/
+dummy.txt
+>>>>>>> feature
